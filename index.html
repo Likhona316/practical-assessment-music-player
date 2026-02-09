@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Music Player</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Web Multimedia Player</h1>
+
+      <div id="location-box">
+        <p id="location-status">Fetching location...</p>
+      </div>
+
+      <div id="drop-zone">
+        <p>Drag & Drop an audio file here or</p>
+        <input type="file" id="file-input" accept="audio/*" />
+      </div>
+
+      <h3 id="file-name">No file selected</h3>
+
+      <audio id="audio-player" controls></audio>
+
+      <hr />
+
+      <p id="status-message"></p>
+
+      <h3>Sample Video</h3>
+      <video id="video-player" width="100%" controls>
+        <source
+          src="https://www.w3schools.com/html/mov_bbb.mp4"
+          type="video/mp4"
+        />
+        Your browser does not support HTML5 video.
+      </video>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+body { font-family: sans-serif; background: #f4f4f9; display: flex; justify-content: center; padding: 20px; }
+.container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 400px; text-align: center; }
+
+#drop-zone {
+    border: 2px dashed #007bff;
+    padding: 20px;
+    margin: 20px 0;
+    transition: background 0.3s;
+}
+
+#drop-zone.hover { background: #e7f3ff; border-color: #0056b3; }
+#location-box { font-size: 0.8rem; color: #666; margin-bottom: 20px; }
+audio, video { margin-top: 10px; width: 100%; }
+
+#status-message {
+    font-size: 0.85rem;
+    color: green;
+    margin-top: 10px;
+}
